@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us | Techno Soft</title>
+  
+</head>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+:root {
+  --primary-color: #00292b;
+  --primary-color-dark: hwb(180 0% 93%);
+}
+
+body{
+   background: var(--primary-color);
+
+}
+.about-header {
+  background-image:green url('forestbg.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.about-header h1 {
+  font-size: 45px;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 10px;
+}
+
+.about-section {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 50px;
+  background-color: #f9f9f9;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.about-text h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about-text p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 200px;
+}
+
+.about-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+</style>
+<body>
+  
+  <header class="about-header">
+    <h1>About Us</h1>
+  </header>
+
+ 
+  <div class="about-section">
+    <div class="about-text">
+      <h2>Who We Are</h2>
+      <p>
+        At Techno Soft, we are passionate about connecting people with nature
+        and meaningful travel experiences. Our mission is to make your journeys
+        memorable while respecting the beauty of the natural world.
+      </p>
+      <p>
+        Our expert team crafts personalized travel packages for nature lovers,
+        adventurers, and explorers. Discover forests, mountains, and hidden
+        gems with us.
+      </p>
+    </div>
+    <div class="about-image">
+      <img src="Forestview.jpg" alt="Forest Image" />
+    </div>
+</div>
+</body>
+</html>
